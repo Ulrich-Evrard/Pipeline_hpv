@@ -1,0 +1,15 @@
+.gitignore
+
+# Prevent uploading real data
+data/*.xlsx
+data/*.csv
+data/*.xls
+data/*.tsv
+
+# Prevent uploading results
+results/*.xlsx
+
+# Python files
+_pycache_/
+*.pyc
+
